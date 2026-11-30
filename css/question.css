@@ -17,7 +17,7 @@ body {
 
 .progress .value {
     background-color: gold;
-    width: 80%;
+    width: 10%;
     height: 20px;
     border-radius: 10px;
     transition: 0.3s;
@@ -55,4 +55,5 @@ body {
 .question-box .choice {
     font-size: 22px;
     border-radius: 120px;
+    cursor: pointer;
 }
