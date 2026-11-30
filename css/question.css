@@ -1,0 +1,58 @@
+body {
+    background-image: url("../images/questions_bg.jpg");
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+
+/* 진행상태바 만들기 */
+.progress {
+    height: 20px;
+    max-width: 500px;
+    background-color: white;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 60px;
+    border-radius: 10px;
+}
+
+.progress .value {
+    background-color: gold;
+    width: 80%;
+    height: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.question-box {
+    max-width: 400px;
+    background-color: white;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 40px;
+    padding-right: 40px;
+    /* padding: 60px 40px; */
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 4px 25px gainsboro;
+}
+
+.question-box .number {
+    font-size: 60px;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 30px;
+    color: lightseagreen;
+}
+
+.question-box .question {
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+    line-height: 1.5;
+}
+
+.question-box .choice {
+    font-size: 22px;
+    border-radius: 120px;
+}
